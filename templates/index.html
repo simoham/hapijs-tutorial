@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <!-- Bootstrap CSS link -->
+    <link href="https://cdn.jsdelivr.net" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  </head>
+  <body>
+    <h1>List cpus on Server {{ostype}}</h1>
+    <table class="table">
+        <thead>
+          <tr>
+            <th scope="col">Cpu Model</th>
+            <th scope="col">Speed</th>
+          </tr>
+        </thead>
+        <tbody>
+
+            {{#each cpus}}   
+                <tr>
+                    <td>{{model}}</td>
+                    <td>{{speed}}</td>
+                </tr>
+            {{/each}}
+         
+          
+        </tbody>
+      </table>
+
+    <!-- Bootstrap JS bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  </body>
+</html>
